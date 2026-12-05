@@ -50,6 +50,4 @@ The notebook compares the ANN regression model with a Linear Regression referenc
 - The risk classifier's precision and recall should be considered together; accuracy alone can hide missed low-yield cases.
 - The notebook should be rerun and its outputs checked in the environment used for assessment.
 
-## Individual review before submission
 
-Pathuri Lakshmi Pradeepthi should be able to explain the dataset, cleaning decisions, train/validation/test split, ANN architecture, activation and loss functions, backpropagation, evaluation metrics, experiment comparisons, and limitations. Any external dataset, reference material, or reused code should be acknowledged according to the course's citation rules.
